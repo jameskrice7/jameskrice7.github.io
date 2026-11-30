@@ -12,3 +12,9 @@ h1,h2,h3,h4{color:var(--ink);font-weight:400;line-height:1.16}h1,h2,h3{font-fami
 @media(max-width:767px){body{font-size:16px}.navbar{padding:.7rem 0}#quarto-content{padding-top:1.4rem}h2{font-size:1.9rem}.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work-card{padding:1.5rem 0}.navbar-nav .nav-link{padding:.7rem}.writing-portfolio iframe{height:380px}}
 @media(max-width:767px){.navbar-brand{font-size:1.05rem}.navbar-container{padding-left:12px;padding-right:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*{transition:none!important;animation:none!important}}
+
+.preprint-pdf {
+  width: 100%;
+  height: clamp(24rem, 65vh, 35rem);
+  border: 1px solid var(--line);
+}

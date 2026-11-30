@@ -3,12 +3,12 @@ title: 'Stochastic Deep Learning: A Probabilistic Framework for Modeling Uncerta
   in Structured Temporal Data'
 lang: en-GB
 cv-updated: '2026-09-27'
-venue: Working paper
+venue: arXiv preprint
 ---
 
 
 ```{=html}
-<div class="record-meta">Working paper</div>
+<div class="record-meta">arXiv:2601.05227</div>
 ```
 
-
+[Read the summary and PDF in Publications](/publications/#stochastic-deep-learning).
