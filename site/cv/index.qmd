@@ -126,81 +126,81 @@ css: cv.css
 ### University of Essex
 
 - **Climate-Contingent Sovereign Finance: Extending Fiscal Limits to Logistical Climate Risk Transmission to Global Assets**  
-  *The Macroeconomics of Climate and Environmental Change*, Banque de France, Paris. PhD poster presentation scheduled for 3–4 February 2027.
+  *The Macroeconomics of Climate and Environmental Change*, Banque de France headquarters, Paris, France. PhD poster presentation scheduled for 3–4 February 2027.
 - **Obstruction Without Denial: Climate Delay at the UN and Carbon Pricing at Home**  
-  *MPG/TIP 2027 Conference*, City St George’s, University of London (Clerkenwell campus). Scheduled for 13 January 2027.
+  *MPG/TIP 2027 Conference*, City St George’s, University of London (Clerkenwell campus), London, UK. Scheduled for 13 January 2027.
 - **The Price of Doubt: Climate obstruction in UN negotiations and domestic carbon pricing**  
-  *Sustainable Transitions Monthly Cohort Meeting*, University of Essex, 18 November 2026.
+  *Sustainable Transitions Monthly Cohort Meeting*, University of Essex, Colchester, UK, 18 November 2026.
 - **Does Climate Misinformation Exacerbate Information Asymmetry?**  
-  *ECPR General Conference* — September 2026.
+  *ECPR General Conference*, Jagiellonian University, Kraków, Poland — September 2026.
 - **From Doctoral Training to Academic Leadership Invited Panel**  
-  *ISA Virtual Conference* — July 2026.
+  *ISA Virtual Conference*, Online — July 2026.
 - **Does Climate Misinformation Exacerbate Information Asymmetry?**  
-  *ISA Virtual Conference* — July 2026.
+  *ISA Virtual Conference*, Online — July 2026.
 - **Does Climate Misinformation Exacerbate Information Asymmetry?**  
-  *SASE General Conference* — July 2026.
+  *SASE General Conference*, Sciences Po Bordeaux, Bordeaux, France — July 2026.
 - **Does Climate Misinformation affect ESG Performance**  
-  *EPSS Annual Conference* — June 2026.
+  *EPSS Annual Conference*, ICC Belfast, Belfast, Northern Ireland, UK — June 2026.
 - **Does Climate Misinformation Exacerbate Information Asymmetry?**  
-  *Essex Sustainable Transitions Annual Conference* — June 2026.
+  *Essex Sustainable Transitions Annual Conference*, Colchester, UK — June 2026.
 - **Neural SDEs for Finance and Asset Pricing**  
-  *JARGON (Essex Internal Seminar)* — June 2026.
+  *JARGON (Essex Internal Seminar)*, Colchester, UK — June 2026.
 - **SCAIRY BioYUFE Adaptation Invited Panel**  
-  *BioYUFE Webinar* — June 2026.
+  *BioYUFE Webinar*, Online — June 2026.
 - **Does Climate Misinformation Exacerbate Information Asymmetry?**  
-  *JARGON (Essex Internal Seminar)* — December 2025.
+  *JARGON (Essex Internal Seminar)*, Colchester, UK — December 2025.
 - **Does Climate Misinformation Affect ESG Performance?**  
-  *Climate, Finance, and Economic Sustainability Workshop, University of Leicester* — December 2025.
+  *Climate, Finance, and Economic Sustainability Workshop, University of Leicester*, Online — December 2025.
 - **Cutting Edge Artificial Intelligence Research**  
-  *HEROES (Essex Internal Seminar)* — November 2025.
+  *HEROES (Essex Internal Seminar)*, Colchester, UK — November 2025.
 - **Panel Talk on Climate Misinformation**  
-  *BioYUFE Meeting (Essex)* — September 2025.
+  *BioYUFE Meeting (Essex)*, Colchester, UK, and online — September 2025.
 - **Does Climate Misinformation Affect ESG Performance?**  
-  *EBS Research Conference (Essex)* — September 2025.
+  *EBS Research Conference (Essex)*, Online — September 2025.
 - **Are Religious Political Actors Constrained by Political Neutrality?**  
-  *ECPR General Conference* — August 2025.
+  *ECPR General Conference*, Aristotle University of Thessaloniki, Thessaloniki, Greece — August 2025.
 - **The Effect of Climate Misinformation on Markets and Policy**  
   *ClimateNLP Seminar* — August 2025.
 - **Literature Gaps in Moral Contagion Theory**  
   *Oxford OCPSG Internal Presentation* — July 2025.
 - **Structural Incentives in Complex Societies Marred by Climate Change**  
-  *Association of Heterodox Economics Annual Conference* — June 2025.
+  *Association of Heterodox Economics Annual Conference*, King’s College London (Waterloo Campus), London, UK — June 2025.
 - **Climate Discourse and ESG Performance in the Post-Truth Era**  
-  *Essex Sustainable Transitions Annual Conference* — June 2025.
+  *Essex Sustainable Transitions Annual Conference*, Colchester, UK — June 2025.
 - **The Effect of Climate Misinformation on Climate Policy Uncertainty**  
-  *Essex Government Department PEPSI Seminar* — March 2025.
+  *Essex Government Department PEPSI Seminar*, Colchester, UK — March 2025.
 - **Frontier Methods in Political Methodology**  
-  *HEROES (Essex Gov Internal Seminar)* — January 2025.
+  *HEROES (Essex Gov Internal Seminar)*, Colchester, UK — January 2025.
 - **An Ecological Ethics for the Anthropocene**  
-  *Science and Religion Forum Annual Conference* — November 2024.
+  *Science and Religion Forum Annual Conference*, Online — November 2024.
 - **International Norms of Environmental Governance**  
-  *Essex Government Conflict Seminar* — November 2024.
+  *Essex Government Conflict Seminar*, Colchester, UK — November 2024.
 
 ### London School of Economics and Political Science
 
 - **The Social Construction of Religious Political Morality**  
-  *LSE MSc Dissertation Seminar* — May 2024.
+  *LSE MSc Dissertation Seminar*, London, UK — May 2024.
 - **Political Liberalism and Moral Pluralism**  
-  *Political Philosophy of Environmental Change Classroom Seminar* — November 2023.
+  *Political Philosophy of Environmental Change Classroom Seminar*, London, UK — November 2023.
 
 ### University of Edinburgh
 
 - **Darwin and Natural Theology**  
-  *Life and Mind Classroom Seminar* — February 2023.
+  *Life and Mind Classroom Seminar*, Edinburgh, UK — February 2023.
 
 ### Harvard Extension School
 
 - **St. Augustine’s Confessions**  
-  *HES Graduate Student Association Conference* — December 2021.
+  *HES Graduate Student Association Conference*, Cambridge, Massachusetts, USA — December 2021.
 
 ### University of Connecticut
 
 - **American Derivative Securities**  
-  *Ph.D. Econometrics III Course Seminar* — April 2020.
+  *Ph.D. Econometrics III Course Seminar*, Storrs, Connecticut, USA — April 2020.
 - **Using Machine Learning for Macroeconomic Prediction**  
-  *UConn Economics Society* — February 2020.
+  *UConn Economics Society*, Storrs, Connecticut, USA — February 2020.
 - **Stabilizing Monetary Policy In an Uncertain World**  
-  *Boston Federal Reserve University Challenge* — November 2019.
+  *Boston Federal Reserve University Challenge*, Federal Reserve Bank of Boston, Boston, Massachusetts, USA — November 2019.
 
 ## Reviewing
 
