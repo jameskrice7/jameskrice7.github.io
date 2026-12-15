@@ -29,6 +29,7 @@ css: cv.css
 - **Fixed-Term Lecturer in Computational Social Science** — *University of Essex, Department of Sociology and Criminology*  
   October 2026–Present.
   - *Introduction to Social Data Science* — **SC207**, Autumn 2026.
+  - *Social Data Science: Uncover, Understand, Unleash* — **SC290**, Spring 2027.
 - **Teaching Assistant** — *UCL Department of Political Science*  
   September 2026–Present. Undergraduate courses:
   - *Data Analysis* — **POLS0010**, Spring 2027.
