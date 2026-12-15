@@ -32,7 +32,7 @@ css: cv.css
   - *Social Data Science: Uncover, Understand, Unleash* — **SC290**, Spring 2027.
 - **Teaching Assistant** — *UCL Department of Political Science*  
   September 2026–January 2027. Undergraduate courses:
-  - *Ethics and Public Policy* — **POLS0064**, Fall 2027.
+  - *Ethics and Public Policy* — **POLS0063**, Fall 2027.
 - **Mercatus Fellowship** — *The Mercatus Center at George Mason University*  
   August 2026–Present. Applied Mainline Political Economy.
 - **Teaching Assistant** — *Essex Summer School in Social Science Data Analysis*  
