@@ -8,6 +8,27 @@ Essays, public scholarship, and policy writing.
 
 ```{=html}
 <div class="work-list writing-list">
+<article class="work-card" id="letters-from-the-estate" aria-labelledby="letters-from-the-estate-title">
+  <p class="eyebrow">Autumn 2026 · Zine</p>
+  <h3 id="letters-from-the-estate-title"><a href="/files/letters-from-the-estate-autumn-2026.pdf">Letters from the Estate</a></h3>
+  <p>Three illustrated essays on British country life and its ideas of class and belonging. The autumn issue explores the return of tweed and waxed jackets, the work of keeping an old country house warm, and a meandering drive along the A40 to Sunday lunch.</p>
+  <div class="writing-portfolio__header">
+    <p><a class="btn btn--primary writing-portfolio__download" href="/files/letters-from-the-estate-autumn-2026.pdf" download>
+      <i class="fas fa-download" aria-hidden="true"></i> Download PDF
+    </a></p>
+  </div>
+  <div class="writing-portfolio__viewer">
+    <iframe
+      src="/files/letters-from-the-estate-autumn-2026.pdf#view=FitH&amp;zoom=page-width"
+      title="Letters from the Estate, Autumn 2026, by James Kennon Rice"
+      loading="lazy">
+    </iframe>
+  </div>
+  <p class="writing-portfolio__open">
+    Prefer a full-screen view?
+    <a href="/files/letters-from-the-estate-autumn-2026.pdf" target="_blank" rel="noopener">Open the zine in a new tab</a>.
+  </p>
+</article>
 <article class="work-card" id="ccod-financial-disinfo-pdf-title"><p class="eyebrow">2026 · Council for Countering Online Disinformation (CCOD)</p><h3><a href="/writing/what-is-financial-disinformation">What is Financial Disinformation? A London Perspective</a></h3><p></p><a class="text-link" href="/writing/what-is-financial-disinformation">Read more <span aria-hidden="true">↗</span></a>
 <div class="writing-portfolio__header"><p><a class="btn btn--primary writing-portfolio__download" href="/files/james-rice-what-is-financial-disinformation-ccod.pdf" download>
       <i class="fas fa-download" aria-hidden="true"></i> Download PDF
