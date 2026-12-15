@@ -10,7 +10,7 @@ css: cv.css
 ## Education
 
 - **Ph.D. in Government** — *University of Essex*  
-  October 2024–October 2027 *(expected)*.
+  October 2024–March 2027 *(expected)*.
 - **MSc in the Philosophy of the Social Sciences** — *London School of Economics and Political Science*  
   September 2023–August 2024.
 - **MSc in Philosophy, Science and Religion** — *University of Edinburgh*  
