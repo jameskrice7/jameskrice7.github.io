@@ -5,7 +5,7 @@ toc: true
 css: cv.css
 ---
 
-[Updated 16 November 2026]{.cv-updated}
+[Updated 15 December 2026]{.cv-updated}
 
 ## Education
 
@@ -24,6 +24,8 @@ css: cv.css
 
 ## Work experience & teaching {#work-experience}
 
+- **Postdoctoral Research Associate (incoming)** — *University of Münster, Institute of Political Science*  
+  Professorship in Political Science with a Focus on International Sustainability. Expected start April 2027.
 - **Fixed-Term Lecturer in Computational Social Science** — *University of Essex, Department of Sociology and Criminology*  
   October 2026–Present.
   - *Introduction to Social Data Science* — **SC207**, Autumn 2026.

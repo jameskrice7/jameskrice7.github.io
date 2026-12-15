@@ -20,9 +20,6 @@ Education
 
 Work experience
 ======
-* Incoming (expected start April 2027): Postdoctoral Research Associate
-  * Institute of Political Science, University of Münster
-  * Professorship in Political Science with a Focus on International Sustainability
 * October 2026 - Present: Fixed-Term Lecturer in Computational Social Science
   * Department of Sociology and Criminology at the University of Essex
     * Autumn 2026
